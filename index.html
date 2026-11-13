@@ -1,116 +1,44 @@
 <!DOCTYPE html>
-<html lang="ukrainian">
-<head> 
+<html lang="uk">
+<head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Портфоліо веброзробника — Олександр Приймак</title>
+  <title>Горизонти</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="layout">
 
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="logo" href="#">OP<span>.dev</span></a>
-      <nav class="nav">
-        <a href="#about">Про мене</a>
-        <a href="#skills">Навички</a>
-        <a href="#projects">Проєкти</a>
-        <a href="#contact">Контакти</a>
+    <header class="header">
+      <h2>✈ Горизонти</h2>
+      <nav>
+        <a href="#">Головна</a>
+        <a href="#">Напрямки</a>
+        <a href="#">Акції</a>
+        <a href="#">Контакти</a>
       </nav>
-    </div>
-  </header>
+    </header>
 
-  <main>
-    <section class="hero" id="about">
-      <div class="container hero-inner">
-        <img class="hero-photo" src="photo.svg" alt="Фотографія Олександра Приймака">
-        <div class="hero-info">
-          <h1>Олександр Приймак</h1>
-          <p class="role">Веброзробник</p>
-          <p class="desc">
-            Створюю сучасні адаптивні вебсайти та інтернет-магазини.
-            зручні інтерфейси та сторінок
-          </p>
-          <div class="hero-buttons">
-            <a class="btn btn-primary" href="#projects">Мої проєкти</a>
-            <a class="btn btn-outline" href="#contact">Зв'язатися</a>
-          </div>
-        </div>
-      </div>
-    </section>
+    <main class="main">
+      <section class="hero">
+        <h1>Відкрийте світ разом з нами</h1>
+        <p>Гарячі тури зі знижками до 30%</p>
+      </section>
 
-    <section class="section" id="skills">
-      <div class="container">
-        <h2>Навички</h2>
-        <ul class="skills">
-          <li>HTML5</li>
-          <li>CSS3</li>
-          <li>Flexbox</li>
-          <li>CSS Grid</li>
-          <li>JavaScript</li>
-          <li>Git / GitHub</li>
-          <li>Адаптивний дизайн</li>
-        </ul>
-      </div>
-    </section>
+      <section class="cards">
+        <div class="card wide"><img src="https://picsum.photos/seed/a1/900/500" alt=""><h3>Туреччина</h3></div>
+        <div class="card tall"><img src="https://picsum.photos/seed/a2/500/900" alt=""><h3>Альпи</h3></div>
+        <div class="card"><img src="https://picsum.photos/seed/a3/500/400" alt=""><h3>Єгипет</h3></div>
+        <div class="card"><img src="https://picsum.photos/seed/a4/500/400" alt=""><h3>Париж</h3></div>
+        <div class="card wide"><img src="https://picsum.photos/seed/a5/900/500" alt=""><h3>Греція</h3></div>
+        <div class="card"><img src="https://picsum.photos/seed/a6/500/400" alt=""><h3>Італія</h3></div>
+        <div class="card"><img src="https://picsum.photos/seed/a7/500/400" alt=""><h3>Мальдіви</h3></div>
+        <div class="card"><img src="https://picsum.photos/seed/a8/500/400" alt=""><h3>Карпати</h3></div>
+      </section>
+    </main>
 
-    <section class="section section-alt" id="projects">
-      <div class="container">
-        <h2>Мої проєкти</h2>
-        <div class="projects">
+    <footer class="footer">© 2026 Горизонти · +380 00 000 00 00</footer>
 
-          <article class="card">
-            <h3>Інтернет-магазин</h3>
-            <p>Каталог товарів із адаптивною сіткою карток, кошиком і фільтрами за категоріями.</p>
-            <p class="tags">htmll </HTML></p>
-            <div class="card-buttons">
-              <a class="btn btn-primary" href="#">Демо</a>
-              <a class="btn btn-outline" href="#">Код</a>
-            </div>
-          </article>
-
-          <article class="card">
-            <h3>Лендінг для кав'ярні</h3>
-            <p>Одностороннка з меню, галереєю та формою бронювання столика.</p>
-            <p class="tags">HTML · CSS · Flexbox</p>
-            <div class="card-buttons">
-              <a class="btn btn-primary" href="#">Демо</a>
-              <a class="btn btn-outline" href="#">Код</a>
-            </div>
-          </article>
-
-          <article class="card">
-            <h3>Навчальна платформа</h3>
-            <p>Сторінка з каталогом курсів, адаптивним меню категорій і картками курсів.</p>
-            <p class="tags">HTML · CSS · Media Queries</p>
-            <div class="card-buttons">
-              <a class="btn btn-primary" href="#">Демо</a>
-              <a class="btn btn-outline" href="#">Код</a>
-            </div>
-          </article>
-
-          <article class="card">
-            <h3>Туристичний сайт</h3>
-            <p>Пропозиції подорожей із фотографіями напрямків, описами та кнопками «Детальніше».</p>
-            <p class="tags">HTML ·</p>
-            <div class="card-buttons">
-              <a class="btn btn-primary" href="#">Демо</a>
-              <a class="btn btn-outline" href="#">Код</a>
-            </div>
-          </article>
-
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer" id="contact">
-    <div class="container">
-      <h2>Контакти</h2>
-      <p>Email: <a href="mailto:oleksandr.pryimak@gmail.com">oleksandr.pryimak@gmail.com</a></p>
-      <p>© 2026 Олександр Приймак</p>
-    </div>
-  </footer>
-
+  </div>
 </body>
 </html>
