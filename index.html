@@ -1,43 +1,92 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="uk">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Горизонти</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Горизонт Тревел — туристична агенція</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="layout">
+  <!-- Головний макет сторінки (.page) побудований через grid-template-areas -->
+  <div class="page">
 
-    <header class="header">
-      <h2>✈ Горизонти</h2>
-      <nav>
-        <a href="#">Головна</a>
-        <a href="#">Напрямки</a>
-        <a href="#">Акції</a>
-        <a href="#">Контакти</a>
+    <header class="site-header">
+      <a class="logo" href="#">Горизонт<span>Тревел</span></a>
+      <nav aria-label="Головне меню">
+        <ul>
+          <li><a href="#destinations">Напрямки</a></li>
+          <li><a href="#about">Про нас</a></li>
+          <li><a href="#contact">Контакти</a></li>
+        </ul>
       </nav>
     </header>
 
-    <main class="main">
-      <section class="hero">
-        <h1>Відкрийте світ разом з нами</h1>
-        <p>Гарячі тури зі знижками до 30%</p>
-      </section>
+    <!-- Рекламний блок на всю ширину сітки -->
+    <section class="hero">
+      <img src="images/hero.svg" alt="Захід сонця над горами">
+      <div class="hero-text">
+        <h1>Подорожі, які запам'ятаються</h1>
+        <p>Підберемо маршрут, візу та готель — вам залишиться лише зібрати валізу.</p>
+        <a class="btn" href="#destinations">Обрати напрямок</a>
+      </div>
+    </section>
 
-      <section class="cards">
-        <div class="card wide"><img src="https://picsum.photos/seed/a1/900/500" alt=""><h3>Туреччина</h3></div>
-        <div class="card tall"><img src="https://picsum.photos/seed/a2/500/900" alt=""><h3>Альпи</h3></div>
-        <div class="card"><img src="https://picsum.photos/seed/a3/500/400" alt=""><h3>Єгипет</h3></div>
-        <div class="card"><img src="https://picsum.photos/seed/a4/500/400" alt=""><h3>Париж</h3></div>
-        <div class="card wide"><img src="https://picsum.photos/seed/a5/900/500" alt=""><h3>Греція</h3></div>
-        <div class="card"><img src="https://picsum.photos/seed/a6/500/400" alt=""><h3>Італія</h3></div>
-        <div class="card"><img src="https://picsum.photos/seed/a7/500/400" alt=""><h3>Мальдіви</h3></div>
-        <div class="card"><img src="https://picsum.photos/seed/a8/500/400" alt=""><h3>Карпати</h3></div>
-      </section>
-    </main>
+    <!-- Сітка карток: 4 колонки, картки різних розмірів -->
+    <section class="destinations" id="destinations" aria-label="Туристичні напрямки">
+      <article class="card card--wide">
+        <img src="images/alps.svg" alt="Альпи">
+        <div class="info"><h2>Альпи</h2><p>Гірськолижні курорти від 790 €</p></div>
+      </article>
+      <article class="card">
+        <img src="images/santorini.svg" alt="Санторіні">
+        <div class="info"><h2>Санторіні</h2><p>від 640 €</p></div>
+      </article>
+      <article class="card card--tall">
+        <img src="images/tokyo.svg" alt="Токіо">
+        <div class="info"><h2>Токіо</h2><p>Тиждень у країні висхідного сонця — від 1 450 €</p></div>
+      </article>
+      <article class="card card--wide">
+        <img src="images/iceland.svg" alt="Ісландія">
+        <div class="info"><h2>Ісландія</h2><p>Північне сяйво й гейзери — від 1 100 €</p></div>
+      </article>
+      <article class="card">
+        <img src="images/maldives.svg" alt="Мальдіви">
+        <div class="info"><h2>Мальдіви</h2><p>від 1 900 €</p></div>
+      </article>
+      <article class="card">
+        <img src="images/paris.svg" alt="Париж">
+        <div class="info"><h2>Париж</h2><p>від 520 €</p></div>
+      </article>
+      <article class="card">
+        <img src="images/safari.svg" alt="Сафарі">
+        <div class="info"><h2>Сафарі</h2><p>від 1 600 €</p></div>
+      </article>
+      <article class="card card--wide">
+        <img src="images/dubai.svg" alt="Дубай">
+        <div class="info"><h2>Дубай</h2><p>Місто майбутнього, пляжі та шопінг — від 780 €</p></div>
+      </article>
+    </section>
 
-    <footer class="footer">© 2026 Горизонти · +380 00 000 00 00</footer>
+    <section class="about" id="about">
+      <h2>Чому обирають нас</h2>
+      <div class="features">
+        <div><strong>12 років</strong><span>на ринку</span></div>
+        <div><strong>30 000+</strong><span>задоволених клієнтів</span></div>
+        <div><strong>24/7</strong><span>підтримка в подорожі</span></div>
+        <div><strong>0 %</strong><span>прихованих платежів</span></div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <h2>Контакти</h2>
+      <p>вул. Подорожна, 10, Київ</p>
+      <p>+380 44 123 45 67</p>
+      <p>hello@horizont.example</p>
+    </section>
+
+    <footer class="site-footer">
+      <p>© 2026 Горизонт Тревел. Усі права захищено.</p>
+    </footer>
 
   </div>
 </body>
