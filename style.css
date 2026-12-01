@@ -6,146 +6,218 @@
 
 body {
   font-family: 'Segoe UI', Arial, sans-serif;
-  background-color: #f8fafc;
+  background-color: #f1f5f9;
   color: #0f172a;
+  line-height: 1.5;
 }
 
-.container {
-  width: 92%;
-  max-width: 1200px;
+/* Основна розмітка сторінки через grid-template-areas */
+.layout {
+  max-width: 1280px;
   margin: 0 auto;
+  padding: 15px;
+  display: grid;
+  grid-template-columns: 1fr 280px;
+  grid-template-rows: auto 1fr auto;
+  grid-template-areas:
+    "header header"
+    "main sidebar"
+    "footer footer";
+  gap: 20px;
+  min-height: 100vh;
 }
 
 .header {
-  background-color: #1e293b;
+  grid-area: header;
+  background-color: #0f172a;
   color: #ffffff;
-  padding: 1rem 0;
-}
-
-.header__inner {
+  padding: 16px 24px;
+  border-radius: 12px;
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
 
 .logo {
-  font-size: 1.5rem;
-  font-weight: 700;
-  color: #ffffff;
-  text-decoration: none;
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.logo span {
+  color: #38bdf8;
 }
 
 .nav {
   display: flex;
-  gap: 1.5rem;
+  gap: 20px;
 }
 
-.nav__link {
-  color: #e2e8f0;
+.nav a {
+  color: #cbd5e1;
   text-decoration: none;
-  font-size: 1rem;
-  transition: color 0.2s;
+  font-weight: 500;
 }
 
-.nav__link:hover {
-  color: #38bdf8;
+.nav a:hover {
+  color: #ffffff;
 }
 
-.page-title {
-  font-size: 2rem;
-  margin: 2rem 0 1.5rem;
-  text-align: center;
+.main {
+  grid-area: main;
 }
 
-/* Комп'ютери (> 900px): 3 колонки */
-.products-grid {
+/* Багатовимірна сітка новин */
+.news-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 1.5rem;
-  padding-bottom: 3rem;
+  grid-auto-rows: minmax(220px, auto);
+  gap: 16px;
 }
 
-.product-card {
+.news-card {
   background-color: #ffffff;
   border-radius: 12px;
-  padding: 1.25rem;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
   display: flex;
   flex-direction: column;
-  align-items: center;
-  text-align: center;
 }
 
-.product-card__img {
-  max-width: 100%;
-  height: auto;
-  border-radius: 8px;
-  margin-bottom: 1rem;
-}
-
-.product-card__title {
-  font-size: 1.25rem;
-  margin-bottom: 0.5rem;
-}
-
-.product-card__price {
-  font-size: 1.15rem;
-  font-weight: 700;
-  color: #2563eb;
-  margin-bottom: 1rem;
-}
-
-.product-card__btn {
+.news-card img {
   width: 100%;
-  padding: 0.75rem;
+  height: 160px;
+  object-fit: cover;
+}
+
+.news-card__content {
+  padding: 16px;
+  flex-grow: 1;
+}
+
+.news-card__content h2,
+.news-card__content h3 {
+  margin-bottom: 8px;
+}
+
+.news-card__content p {
+  font-size: 14px;
+  color: #475569;
+}
+
+.badge {
+  display: inline-block;
   background-color: #2563eb;
   color: #ffffff;
-  border: none;
-  border-radius: 8px;
-  font-size: 1rem;
-  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 4px;
+  margin-bottom: 8px;
 }
 
-.product-card__btn:hover {
-  background-color: #1d4ed8;
+/* Об'єднання комірок */
+.news-card--featured {
+  grid-column: span 2;
+  grid-row: span 2;
 }
 
-/* Планшети (601px - 900px): 2 колонки */
+.news-card--featured img {
+  height: 280px;
+}
+
+.news-card--wide {
+  grid-column: span 2;
+}
+
+.news-card--tall {
+  grid-row: span 2;
+}
+
+.news-card--tall img {
+  height: 240px;
+}
+
+.sidebar {
+  grid-area: sidebar;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.sidebar h2 {
+  font-size: 18px;
+  margin-bottom: 14px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+.popular-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.popular-list a {
+  text-decoration: none;
+  color: #1e293b;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.popular-list a:hover {
+  color: #2563eb;
+}
+
+.footer {
+  grid-area: footer;
+  background-color: #0f172a;
+  color: #94a3b8;
+  text-align: center;
+  padding: 16px;
+  border-radius: 12px;
+  font-size: 14px;
+}
+
+/* Планшет (до 900px) */
 @media (max-width: 900px) {
-  .products-grid {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 1.2rem;
+  .layout {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "header"
+      "main"
+      "sidebar"
+      "footer";
   }
 
-  .page-title {
-    font-size: 1.75rem;
+  .news-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .news-card--featured,
+  .news-card--wide,
+  .news-card--tall {
+    grid-column: auto;
+    grid-row: auto;
   }
 }
 
-/* Смартфони (до 600px): 1 колонка та вертикальне меню */
+/* Смартфон (до 600px) */
 @media (max-width: 600px) {
-  .header__inner {
+  .header {
     flex-direction: column;
-    gap: 0.75rem;
+    gap: 12px;
   }
 
   .nav {
-    flex-direction: column;
-    align-items: center;
-    gap: 0.5rem;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
   }
 
-  .products-grid {
+  .news-grid {
     grid-template-columns: 1fr;
-    gap: 1rem;
-  }
-
-  .page-title {
-    font-size: 1.4rem;
-    margin: 1.25rem 0;
-  }
-
-  .product-card {
-    padding: 1rem;
   }
 }
