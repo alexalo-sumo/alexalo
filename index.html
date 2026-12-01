@@ -3,37 +3,65 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Каталог товарів — Sass та Less</title>
-  <!-- Можна перемикати між style-scss.css та style-less.css -->
-  <link rel="stylesheet" href="style-scss.css">
+  <title>TechStore — Адаптивний інтернет-магазин</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="header">
-    <h1>Каталог електроніки</h1>
-    <p>Практична робота: CSS-препроцесори Sass та Less (Варіант 1)</p>
+    <div class="container header__inner">
+      <a href="#" class="logo">TechStore</a>
+      <nav class="nav">
+        <a href="#" class="nav__link">Головна</a>
+        <a href="#" class="nav__link">Каталог</a>
+        <a href="#" class="nav__link">Акції</a>
+        <a href="#" class="nav__link">Контакти</a>
+      </nav>
+    </div>
   </header>
 
   <main class="container">
-    <section class="catalog">
-      <article class="card">
-        <h2 class="card__title">Смартфон Galaxy S26</h2>
-        <p class="card__desc">Флагманський смартфон із яскравим AMOLED-дисплеєм, потужним процесором та камерою 200 Мп.</p>
-        <div class="card__price">34 999 грн</div>
-        <button class="card__btn">Купити</button>
+    <h1 class="page-title">Популярні товари</h1>
+    <section class="products-grid">
+      <article class="product-card">
+        <img src="https://placehold.co/400x260/2563eb/ffffff?text=Laptop+Pro" alt="Ноутбук Pro" class="product-card__img">
+        <h2 class="product-card__title">Ноутбук Pro 15</h2>
+        <p class="product-card__price">38 999 грн</p>
+        <button class="product-card__btn">Купити</button>
       </article>
 
-      <article class="card">
-        <h2 class="card__title">Ноутбук ProBook 16</h2>
-        <p class="card__desc">Легкий та продуктивний ультрабук для роботи й навчання з автономністю до 14 годин.</p>
-        <div class="card__price">42 500 грн</div>
-        <button class="card__btn">Купити</button>
+      <article class="product-card">
+        <img src="https://placehold.co/400x260/0f766e/ffffff?text=Smartphone+X" alt="Смартфон X" class="product-card__img">
+        <h2 class="product-card__title">Смартфон X12</h2>
+        <p class="product-card__price">24 500 грн</p>
+        <button class="product-card__btn">Купити</button>
       </article>
 
-      <article class="card">
-        <h2 class="card__title">Навушники SoundMax ANC</h2>
-        <p class="card__desc">Бездротові навушники з активним шумозаглушенням та об'ємним студійним звучанням.</p>
-        <div class="card__price">6 499 грн</div>
-        <button class="card__btn">Купити</button>
+      <article class="product-card">
+        <img src="https://placehold.co/400x260/4f46e5/ffffff?text=Headphones" alt="Навушники" class="product-card__img">
+        <h2 class="product-card__title">Навушники Studio</h2>
+        <p class="product-card__price">5 200 грн</p>
+        <button class="product-card__btn">Купити</button>
+      </article>
+
+      <article class="product-card">
+        <img src="https://placehold.co/400x260/b45309/ffffff?text=Smartwatch" alt="Смартгодинник" class="product-card__img">
+        <h2 class="product-card__title">Смартгодинник Fit</h2>
+        <p class="product-card__price">7 800 грн</p>
+        <button class="product-card__btn">Купити</button>
+      </article>
+
+      <article class="product-card">
+        <img src="https://placehold.co/400x260/be123c/ffffff?text=Tablet+Air" alt="Планшет" class="product-card__img">
+        <h2 class="product-card__title">Планшет Air 11</h2>
+        <p class="product-card__price">19 300 грн</p>
+        <button class="product-card__btn">Купити</button>
+      </article>
+
+      <article class="product-card">
+        <img src="https://placehold.co/400x260/15803d/ffffff?text=Camera+4K" alt="Камера 4K" class="product-card__img">
+        <h2 class="product-card__title">Екшн-камера 4K</h2>
+        <p class="product-card__price">12 400 грн</p>
+        <button class="product-card__btn">Купити</button>
       </article>
     </section>
   </main>
