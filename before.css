@@ -1,0 +1,132 @@
+/* Початковий неоптимізований CSS із дублюванням коду */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f3f4f6;
+  color: #111827;
+}
+
+.page-header {
+  background-color: #ffffff;
+  padding: 24px;
+  text-align: center;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.catalog {
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* Дублювання 1: однакові стилі для карток */
+.catalog article:nth-child(1) {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+}
+
+.catalog article:nth-child(2) {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  border: 2px solid #0d9488;
+}
+
+.catalog article:nth-child(3) {
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Дублювання 2: однакові стилі заголовків */
+.catalog article:nth-child(1) h2 {
+  font-size: 20px;
+  margin: 0 0 10px 0;
+  color: #111827;
+}
+
+.catalog article:nth-child(2) h2 {
+  font-size: 20px;
+  margin: 0 0 10px 0;
+  color: #111827;
+}
+
+.catalog article:nth-child(3) h2 {
+  font-size: 20px;
+  margin: 0 0 10px 0;
+  color: #111827;
+}
+
+.product-card__badge {
+  display: inline-block;
+  align-self: flex-start;
+  background-color: #0d9488;
+  color: #ffffff;
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.product-card__desc {
+  color: #4b5563;
+  font-size: 14px;
+  flex-grow: 1;
+}
+
+.product-card__price {
+  font-size: 20px;
+  font-weight: bold;
+  color: #0d9488;
+  margin: 14px 0;
+}
+
+/* Дублювання 3: однакові стилі кнопок */
+.catalog article:nth-child(1) button {
+  background-color: #0d9488;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.catalog article:nth-child(2) button {
+  background-color: #0d9488;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.catalog article:nth-child(3) button {
+  background-color: #0d9488;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+@media (max-width: 600px) {
+  .catalog {
+    grid-template-columns: 1fr;
+  }
+}

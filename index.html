@@ -3,67 +3,37 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>TechStore — Адаптивний інтернет-магазин</title>
-  <link rel="stylesheet" href="style.css">
+  <title>Оптимізація CSS — Каталог товарів</title>
+  <!-- Для перевірки початкової версії підключіть before.css -->
+  <link rel="stylesheet" href="after.css">
 </head>
 <body>
-  <header class="header">
-    <div class="container header__inner">
-      <a href="#" class="logo">TechStore</a>
-      <nav class="nav">
-        <a href="#" class="nav__link">Головна</a>
-        <a href="#" class="nav__link">Каталог</a>
-        <a href="#" class="nav__link">Акції</a>
-        <a href="#" class="nav__link">Контакти</a>
-      </nav>
-    </div>
+  <header class="page-header">
+    <h1 class="page-header__title">Каталог товарів</h1>
   </header>
 
-  <main class="container">
-    <h1 class="page-title">Популярні товари</h1>
-    <section class="products-grid">
-      <article class="product-card">
-        <img src="https://placehold.co/400x260/2563eb/ffffff?text=Laptop+Pro" alt="Ноутбук Pro" class="product-card__img">
-        <h2 class="product-card__title">Ноутбук Pro 15</h2>
-        <p class="product-card__price">38 999 грн</p>
-        <button class="product-card__btn">Купити</button>
-      </article>
+  <main class="catalog">
+    <article class="product-card">
+      <h2 class="product-card__title">Механічна клавіатура KeyPro</h2>
+      <p class="product-card__desc">Компактна клавіатура з тихими перемикачами та підсвічуванням.</p>
+      <p class="product-card__price">2 899 грн</p>
+      <button class="product-card__btn" type="button">Купити</button>
+    </article>
 
-      <article class="product-card">
-        <img src="https://placehold.co/400x260/0f766e/ffffff?text=Smartphone+X" alt="Смартфон X" class="product-card__img">
-        <h2 class="product-card__title">Смартфон X12</h2>
-        <p class="product-card__price">24 500 грн</p>
-        <button class="product-card__btn">Купити</button>
-      </article>
+    <article class="product-card product-card--featured">
+      <span class="product-card__badge">Хіт продажу</span>
+      <h2 class="product-card__title">Ігрова миша SwiftX</h2>
+      <p class="product-card__desc">Надлегка бездротова миша із сенсором 26 000 DPI.</p>
+      <p class="product-card__price">1 950 грн</p>
+      <button class="product-card__btn" type="button">Купити</button>
+    </article>
 
-      <article class="product-card">
-        <img src="https://placehold.co/400x260/4f46e5/ffffff?text=Headphones" alt="Навушники" class="product-card__img">
-        <h2 class="product-card__title">Навушники Studio</h2>
-        <p class="product-card__price">5 200 грн</p>
-        <button class="product-card__btn">Купити</button>
-      </article>
-
-      <article class="product-card">
-        <img src="https://placehold.co/400x260/b45309/ffffff?text=Smartwatch" alt="Смартгодинник" class="product-card__img">
-        <h2 class="product-card__title">Смартгодинник Fit</h2>
-        <p class="product-card__price">7 800 грн</p>
-        <button class="product-card__btn">Купити</button>
-      </article>
-
-      <article class="product-card">
-        <img src="https://placehold.co/400x260/be123c/ffffff?text=Tablet+Air" alt="Планшет" class="product-card__img">
-        <h2 class="product-card__title">Планшет Air 11</h2>
-        <p class="product-card__price">19 300 грн</p>
-        <button class="product-card__btn">Купити</button>
-      </article>
-
-      <article class="product-card">
-        <img src="https://placehold.co/400x260/15803d/ffffff?text=Camera+4K" alt="Камера 4K" class="product-card__img">
-        <h2 class="product-card__title">Екшн-камера 4K</h2>
-        <p class="product-card__price">12 400 грн</p>
-        <button class="product-card__btn">Купити</button>
-      </article>
-    </section>
+    <article class="product-card">
+      <h2 class="product-card__title">Монітор UltraView 27"</h2>
+      <p class="product-card__desc">IPS-матриця 2K з частотою оновлення 165 Гц для роботи та ігор.</p>
+      <p class="product-card__price">11 400 грн</p>
+      <button class="product-card__btn" type="button">Купити</button>
+    </article>
   </main>
 </body>
 </html>
